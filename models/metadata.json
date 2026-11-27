@@ -1,0 +1,21 @@
+{
+  "feature_columns": [
+    "age",
+    "attendance_pct",
+    "study_hours_per_week",
+    "previous_score",
+    "assignment_completion_pct",
+    "internal_assessment_score",
+    "participation_score",
+    "sleep_hours_per_day",
+    "extracurricular_hours_per_week",
+    "failed_subjects"
+  ],
+  "class_names": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "target": "performance_category",
+  "random_state": 42
+}
