@@ -5,6 +5,12 @@ import pandas as pd
 import streamlit as st
 import joblib
 import tensorflow as tf
+import os
+
+# TensorFlow logging suppress
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
+from absl import logging as absl_logging
+absl_logging.set_verbosity(absl_logging.ERROR)
 
 ROOT = Path(__file__).resolve().parent
 MODEL_DIR = ROOT / "models"

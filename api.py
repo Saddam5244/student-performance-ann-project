@@ -6,6 +6,13 @@ import pandas as pd
 import tensorflow as tf
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
+import os
+
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
+
+from absl import logging as absl_logging
+absl_logging.set_verbosity(absl_logging.ERROR)
+
 
 ROOT = Path(__file__).resolve().parent
 MODEL_DIR = ROOT / "models"
