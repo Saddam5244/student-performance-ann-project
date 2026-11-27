@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Student Performance Risk Predictor
 
 A beginner-friendly ANN + machine-learning project based on the supplied Month 3 project brief and CSV dataset.
@@ -117,3 +118,6 @@ The dataset is split into 80% training and 20% test data with stratification. St
 - Do not use predictions as the sole basis for high-stakes decisions, grading, or penalties.
 - Probability outputs are model scores and are not necessarily calibrated probabilities.
 - The code expects the supplied dataset column names and target `performance_category`.
+=======
+# student-performance-ann-project
+>>>>>>> 6f7c525e21d7784d9ba73585048dd21766cebf74
