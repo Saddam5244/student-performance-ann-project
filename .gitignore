@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.keras
+models/*.joblib
+models/metadata.json
+reports/*.txt
+reports/*.png
+.streamlit/
